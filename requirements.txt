@@ -1,0 +1,7 @@
+# Verified with Python 3.12. pypot 5 pulls ikpy==3.0.1, scipy, pyserial,
+# and opencv (the torso description lists a camera this script does not use).
+numpy>=1.26
+pypot>=5.0.2
+poppy-torso>=3.0.0
+matplotlib>=3.8
+pillow>=10
